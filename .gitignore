@@ -1,0 +1,12 @@
+.env*
+*.pem
+*.key
+*.log
+*.json
+*.zip
+__pycache__/
+*.py[cod]
+.venv/
+work/
+credentials*
+secrets*
